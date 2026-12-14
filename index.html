@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"content="width=device-width, initial-scale=1.0">
+    <meta
+        name="description"
+        content="A special 26th monthsary surprise.">
+    <title>26 Months With You 💜</title> 
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <audio
+        id="backgroundMusic"
+        loop
+        preload="auto"
+    >
+
+        <source
+            src="music/background.mp3"
+            type="audio/mpeg"
+        >
+
+    </audio>
+
+    <button
+        id="musicButton"
+        class="music-button"
+        aria-label="Toggle music"
+    >
+
+        🔇
+
+    </button>
+
+    <div
+        id="floatingHearts"
+        class="floating-hearts"
+    ></div>
+
+    <div
+        id="sparkles"
+        class="sparkles"
+    ></div>
+
+    <section
+        id="welcomeScreen"
+        class="screen welcome-screen"
+    >
+
+        <div class="welcome-content">
+
+
+            <div class="big-heart">
+
+                ♥
+
+            </div>
+
+
+        <p class="small-label"> A little surprise for you Love ko !</p>
+        <h1> 26 Months </h1>
+        <h2> With You 💜 </h2>
+
+
+            <p class="intro-text"> 26 months of memories, laughter, little moments,
+                and a story that continues. </p>
+
+            <button
+                id="startButton"
+                class="main-button"
+            >
+
+                Open this 💌
+
+            </button>
+
+        </div>
+    </section>
+
+    <section
+        id="monthsScreen"
+        class="screen hidden"
+    >
+
+        <div class="page-content">
+
+
+        <p class="small-label"> OUR LITTLE STORY </p>
+        <h1> 26 Months 💜 </h1>
+        <p class="section-description"> Every heart holds a little piece of our journey. </p>
+
+            <div
+                id="heartContainer"
+                class="heart-container"
+            ></div>
+
+            <p class="hint"> Tap a heart to open a memory ✨ </p>
+
+
+        </div>
+
+    </section>
+
+    <div
+        id="memoryModal"
+        class="modal hidden">
+        <div class="memory-card">
+
+            <button
+                id="closeMemory"
+                class="close-button"
+            >
+
+                ×
+
+            </button>
+
+            <p
+                id="memoryNumber"
+                class="memory-number"
+            >
+
+                MONTH 1
+
+            </p>
+
+            <div class="memory-heart">
+
+                ♥
+                
+            </div>
+
+            <h2 
+                id="memoryTitle"
+            >
+
+                Our Memory
+
+            </h2>
+
+            <div class="photo-wrapper">
+
+                <img
+                    id="memoryImage"
+                    src=""
+                    alt="Our memory"
+                >
+
+                <div
+                    id="photoPlaceholder"
+                    class="photo-placeholder"
+                >
+
+                    📸
+
+                    <span>
+                        Add your photo
+                    </span>
+
+                </div> 
+
+            </div>
+
+            <p
+                id="memoryText"
+                class="memory-text"
+            >Our beautiful memory.
+
+            </p>
+
+            <div class="memory-navigation">
+
+
+                <button
+                    id="previousButton"
+                    class="nav-button"
+                >
+
+                    ← Previous
+
+                </button>
+
+
+                <button
+                    id="nextButton"
+                    class="nav-button"
+                >
+
+                    Next →
+
+                </button>
+
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+    <section
+        id="finalScreen"
+        class="screen hidden"
+    >
+
+        <div class="final-content">
+
+
+            <p class="small-label">
+
+                ONE LAST SURPRISE
+
+            </p>
+
+
+            <div class="final-heart">
+
+                ♥
+
+            </div>
+
+
+            <h1>
+
+                26 Months
+
+            </h1>
+
+
+            <h2>
+
+                And Still Counting... 💜
+
+            </h2>
+
+
+            <p class="final-intro">
+
+                You made it through all 26 hearts.
+
+                <br>
+
+                But there's one more thing
+                I want you to read.
+
+            </p>
+
+
+            <button
+                id="letterButton"
+                class="main-button"
+            >
+
+                Open My Letter 💌
+
+            </button>
+
+
+        </div>
+
+    </section>
+
+    <section
+        id="letterScreen"
+        class="screen hidden"
+    >
+
+        <div class="letter-card">
+
+
+            <div class="letter-decoration">
+
+                💜
+
+            </div>
+
+
+            <p class="small-label">
+
+                FOR YOU
+
+            </p>
+
+
+            <h1>
+
+                A Letter For You
+
+            </h1>
+
+
+            <div
+                id="letterText"
+                class="letter-text"
+            ></div>
+
+
+            <div
+                id="letterCursor"
+                class="letter-cursor"
+            >
+
+                ♥
+
+            </div>
+
+
+            <button
+                id="finishButton"
+                class="main-button hidden"
+            >
+
+                One Last Surprise 🎁
+
+            </button>
+
+
+        </div>
+
+    </section>
+
+    <section
+        id="surpriseScreen"
+        class="screen hidden"
+    >
+
+        <div class="surprise-content">
+
+
+            <div
+                id="surpriseBox"
+                class="surprise-box"
+            >
+
+                🎁
+
+            </div>
+
+
+            <p class="small-label">
+
+                OUR 26TH MONTHSARY
+
+            </p>
+
+
+            <h1>
+
+                Happy 26th Monthsary! 💜
+
+            </h1>
+
+
+            <p class="surprise-message">
+
+                Here's to every memory we've made,
+                every laugh we've shared,
+                and all the moments still waiting
+                for us. </p>
+
+
+            <div class="final-hearts">
+
+                ♥ ♥ ♥
+
+            </div>
+
+
+            <button
+                id="restartButton"
+                class="main-button"
+            >
+
+                Start Again 💌
+
+            </button>
+
+
+        </div>
+
+    </section>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
